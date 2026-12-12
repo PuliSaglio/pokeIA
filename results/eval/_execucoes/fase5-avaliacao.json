@@ -1,0 +1,24 @@
+{
+  "eval": {
+    "qlearning-shaped-300k-immune-s1-pool": 0,
+    "qlearning-shaped-300k-immune-s1-chimecho": 0,
+    "qlearning-shaped-300k-immune-s2-pool": 0,
+    "qlearning-shaped-300k-immune-s2-chimecho": 0,
+    "qlearning-shaped-300k-immune-s3-pool": 0,
+    "qlearning-shaped-300k-immune-s3-chimecho": 0,
+    "qlearning-shaped-300k-s1-pool": 0,
+    "qlearning-shaped-300k-s1-chimecho": 0,
+    "qlearning-shaped-300k-s2-pool": 0,
+    "qlearning-shaped-300k-s2-chimecho": 0,
+    "qlearning-shaped-300k-s3-pool": 0,
+    "qlearning-shaped-300k-s3-chimecho": 0,
+    "qlearning-shaped-1m-immune-s1-pool": 0,
+    "qlearning-shaped-1m-immune-s1-chimecho": 0,
+    "qlearning-shaped-1m-immune-s2-pool": 0,
+    "qlearning-shaped-1m-immune-s2-chimecho": 0,
+    "qlearning-shaped-1m-immune-s3-pool": 0,
+    "qlearning-shaped-1m-immune-s3-chimecho": 0,
+    "checkpoints": 0
+  },
+  "elapsed_seconds": 332.44091391563416
+}

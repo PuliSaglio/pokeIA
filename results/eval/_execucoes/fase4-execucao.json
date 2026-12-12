@@ -1,0 +1,18 @@
+{
+  "runs": [
+    "dqn-shaped-1m-immune-s1",
+    "dqn-shaped-1m-immune-s2",
+    "dqn-shaped-1m-immune-s3",
+    "dqn-shaped-300k-immune-s1",
+    "dqn-shaped-300k-immune-s2",
+    "dqn-shaped-300k-immune-s3",
+    "dqn-shaped-300k-s1",
+    "dqn-shaped-300k-s2",
+    "dqn-shaped-300k-s3",
+    "dqn-sparse-300k-immune-s1",
+    "dqn-sparse-300k-immune-s2",
+    "dqn-sparse-300k-immune-s3"
+  ],
+  "elapsed_seconds": 6852.3648982048035,
+  "failures": []
+}

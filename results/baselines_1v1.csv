@@ -1,0 +1,19 @@
+rodada,swampert,oponente,winrate,n
+1,Aleatório,Aleatório,0.68,200
+1,Aleatório,Maior dano,0.68,200
+1,Aleatório,Heurística,0.57,200
+1,Maior dano,Aleatório,0.71,200
+1,Maior dano,Maior dano,0.63,200
+1,Maior dano,Heurística,0.66,200
+1,Heurística,Aleatório,0.89,200
+1,Heurística,Maior dano,0.90,200
+1,Heurística,Heurística,0.80,200
+2,Aleatório,Aleatório,0.74,200
+2,Aleatório,Maior dano,0.70,200
+2,Aleatório,Heurística,0.59,200
+2,Maior dano,Aleatório,0.67,200
+2,Maior dano,Maior dano,0.66,200
+2,Maior dano,Heurística,0.57,200
+2,Heurística,Aleatório,0.91,200
+2,Heurística,Maior dano,0.87,200
+2,Heurística,Heurística,0.84,200

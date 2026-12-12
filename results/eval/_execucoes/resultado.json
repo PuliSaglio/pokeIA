@@ -1,0 +1,24 @@
+{
+  "train_completed": [
+    "ppo-shaped-50k-final",
+    "ppo-sparse-300k-s2",
+    "ppo-sparse-300k-s1",
+    "ppo-shaped-300k-s1",
+    "ppo-shaped-300k-s2",
+    "ppo-sparse-300k-s3",
+    "ppo-shaped-300k-s3",
+    "ppo-shaped-300k-immune-s1",
+    "ppo-shaped-300k-immune-s2",
+    "ppo-shaped-300k-immune-s3",
+    "ppo-shaped-300k-lev30-s1",
+    "ppo-shaped-300k-lev30-s2",
+    "ppo-shaped-300k-lev30-s3",
+    "ppo-shaped-1m-s2",
+    "ppo-shaped-1m-s1",
+    "ppo-shaped-1m-s3"
+  ],
+  "train_incomplete": [],
+  "eval_failures": [],
+  "start": 1796855352,
+  "end": 1796862618.2686315
+}

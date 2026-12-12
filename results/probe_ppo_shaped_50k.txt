@@ -1,0 +1,6 @@
+normal    n=3153 vit=0.90 | todos turnos earthquake=0.69 surf=0.17 icebeam=0.14 toxic=0.00 | 1º turno earthquake=0.70 surf=0.18 icebeam=0.12 toxic=0.00
+          depois de EQ sem dano (n=753): earthquake=0.98 surf=0.02 icebeam=0.00 toxic=0.00
+voador    n= 629 vit=0.90 | todos turnos earthquake=0.00 surf=0.27 icebeam=0.72 toxic=0.01 | 1º turno earthquake=0.00 surf=0.18 icebeam=0.82 toxic=0.00
+          depois de EQ sem dano (n=12): earthquake=0.58 surf=0.00 icebeam=0.00 toxic=0.42
+levitate  n= 218 vit=0.63 | todos turnos earthquake=0.47 surf=0.31 icebeam=0.22 toxic=0.00 | 1º turno earthquake=0.30 surf=0.47 icebeam=0.22 toxic=0.00
+          depois de EQ sem dano (n=512): earthquake=0.95 surf=0.05 icebeam=0.00 toxic=0.00

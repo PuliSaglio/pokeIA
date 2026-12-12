@@ -1,0 +1,14 @@
+{
+  "train": {
+    "qlearning-shaped-300k-immune-s1": 0,
+    "qlearning-shaped-300k-immune-s2": 0,
+    "qlearning-shaped-300k-immune-s3": 0,
+    "qlearning-shaped-300k-s1": 0,
+    "qlearning-shaped-300k-s2": 0,
+    "qlearning-shaped-300k-s3": 0,
+    "qlearning-shaped-1m-immune-s1": 0,
+    "qlearning-shaped-1m-immune-s2": 0,
+    "qlearning-shaped-1m-immune-s3": 0
+  },
+  "elapsed_seconds": 4905.81481552124
+}
