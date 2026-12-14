@@ -1,0 +1,3 @@
+fim --reward shaped --seed 3 --no-identity --opponent heuristic --name 3v3-ppo-shaped-noid-vsheur-300k-s3 rc=0
+fim --reward shaped --seed 1 --no-identity --opponent heuristic --name 3v3-ppo-shaped-noid-vsheur-300k-s1 rc=0
+fim --reward shaped --seed 2 --no-identity --opponent heuristic --name 3v3-ppo-shaped-noid-vsheur-300k-s2 rc=0

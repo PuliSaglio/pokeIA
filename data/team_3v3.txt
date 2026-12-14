@@ -1,0 +1,29 @@
+Swampert @ Leftovers
+Ability: Torrent
+Level: 100
+EVs: 252 HP / 4 Atk / 252 SpD
+Relaxed Nature
+- Earthquake
+- Surf
+- Ice Beam
+- Toxic
+
+Charizard @ Leftovers
+Ability: Blaze
+Level: 100
+EVs: 4 Atk / 252 SpA / 252 Spe
+Timid Nature
+- Flamethrower
+- Dragon Claw
+- Earthquake
+- Aerial Ace
+
+Venusaur @ Leftovers
+Ability: Overgrow
+Level: 100
+EVs: 252 HP / 252 SpA / 4 SpD
+Modest Nature
+- Giga Drain
+- Sludge Bomb
+- Sleep Powder
+- Synthesis
