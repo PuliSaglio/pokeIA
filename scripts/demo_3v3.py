@@ -43,6 +43,19 @@ class LeadTeamBuilder(PoolTeamBuilder3v3):
         return "]".join(team)
 
 
+def team_with_lead(species):
+    """Reordena o time fixo para que `species` abra a batalha.
+
+    Ações e observação são indexadas pela espécie (SLOT_INDEX), não pela posição no time,
+    então a ordem enviada ao Showdown não muda o que o modelo vê nem o que ele escolhe.
+    """
+    blocks = [b for b in AGENT_TEAM.strip().split("\n\n") if b.strip()]
+    lead = [b for b in blocks if b.split()[0].lower() == species.lower()]
+    if not lead:
+        raise ValueError(f"'{species}' não está no time do agente")
+    return "\n\n".join(lead + [b for b in blocks if b not in lead]) + "\n"
+
+
 def describe_mon(mon):
     return f"{mon.species} ({hp_fraction(mon):.0%})" if mon else "sem ativo"
 
@@ -99,7 +112,7 @@ async def run(args):
     bot_name = f"SwampertTeam{suffix}"
     options = dict(server_configuration=server_configuration(args.porta), battle_format=BATTLE_FORMAT)
     bot = DemoPlayer(
-        AccountConfiguration(bot_name, None), team=AGENT_TEAM, policy=args.politica,
+        AccountConfiguration(bot_name, None), team=team_with_lead(args.meu_lider) if args.meu_lider else AGENT_TEAM, policy=args.politica,
         run_dir=args.run_dir, port=args.porta, delay=args.delay, **options,
     )
     if args.modo == "jogar":
@@ -132,6 +145,7 @@ def main():
     parser.add_argument("--espera", type=float, default=15, help="Segundos antes de começar a assistir.")
     parser.add_argument("--porta", type=int, default=8000)
     parser.add_argument("--lider", help="Espécie que abre o time do oponente (ex.: sceptile).")
+    parser.add_argument("--meu-lider", help="Espécie do time do agente que abre a batalha (ex.: charizard).")
     args = parser.parse_args()
     if args.politica == "ppo" and args.run_dir is None:
         parser.error("Informe --run-dir para usar PPO.")
@@ -140,6 +154,11 @@ def main():
     if args.lider:
         try:
             pool_for_species(args.lider)
+        except ValueError as error:
+            parser.error(str(error))
+    if args.meu_lider:
+        try:
+            team_with_lead(args.meu_lider)
         except ValueError as error:
             parser.error(str(error))
     if args.politica == "ppo":
