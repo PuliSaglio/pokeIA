@@ -1,0 +1,29 @@
+{
+  "name": "qlearning-shaped-300k-immune-s3",
+  "algo": "qlearning",
+  "reward": "shaped",
+  "seed": 3,
+  "timesteps": 300000,
+  "battle_format": "gen3customgame",
+  "include_type_multipliers": false,
+  "levitate_share": 0,
+  "memory_signal": "immune",
+  "actions": [
+    "earthquake",
+    "surf",
+    "icebeam",
+    "toxic"
+  ],
+  "checkpoint_every": 10000,
+  "hyperparameters": {
+    "alpha": 0.15,
+    "gamma": 0.98,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "exploration_fraction": 0.65
+  },
+  "state_memory_bit": "earthquake_blocked_by_immunity",
+  "timesteps_completed": 300000,
+  "episodes_completed": 75071,
+  "elapsed_seconds": 1079.9035625660035
+}

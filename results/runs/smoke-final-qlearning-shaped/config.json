@@ -1,0 +1,23 @@
+{
+  "name": "smoke-final-qlearning-shaped",
+  "algo": "qlearning",
+  "reward": "shaped",
+  "seed": 42,
+  "timesteps": 3000,
+  "battle_format": "gen3customgame",
+  "include_type_multipliers": false,
+  "actions": [
+    "earthquake",
+    "surf",
+    "icebeam",
+    "toxic"
+  ],
+  "checkpoint_every": 3000,
+  "hyperparameters": {
+    "alpha": 0.15,
+    "gamma": 0.98,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "exploration_fraction": 0.65
+  }
+}

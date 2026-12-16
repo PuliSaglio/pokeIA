@@ -30,8 +30,9 @@ oponente heurístico). A discussão completa está no relatório (`report/relato
 | `report/lacunas.md`, `report/3v3/lacunas-3v3.md` | Análises de comportamento além da taxa de vitória. |
 | `tests/` | Testes do ambiente, da máscara, da memória e do Q-Learning. |
 
-Os modelos treinados e os logs de treino (`results/runs/`) não estão no repositório, por tamanho.
-Para reproduzi-los, rode os comandos de treino abaixo.
+De cada execução de treino, `results/runs/<nome>/` guarda a configuração (`config.json`) e o log
+por batalha (`episodes.csv`). Os modelos e checkpoints não estão no repositório, por tamanho; para
+recriá-los, rode os comandos de treino abaixo.
 
 ## Instalação
 
