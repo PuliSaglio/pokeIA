@@ -1,4 +1,4 @@
-"""Figuras do Marco 9 (fase 5, Q-Learning): checkpoints sem exploração e comparação final dos 3 algoritmos."""
+"""Figuras 11–12: checkpoints sem exploração e comparação final dos 3 algoritmos."""
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd

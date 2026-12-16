@@ -1,4 +1,4 @@
-"""Figuras do Marco 8 (fase 4, DQN): DQN × PPO na avaliação, memória sem sinal e curvas de treino."""
+"""Figuras 9–10: DQN × PPO na avaliação, memória sem sinal e curvas de treino."""
 import glob
 import matplotlib.pyplot as plt
 import numpy as np

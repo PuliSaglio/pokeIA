@@ -165,7 +165,7 @@ def section(title):
     print(f"\n=== {title} ===")
 
 
-# ---------------------------------------------------------------- 1. placar pareado
+# 1. placar pareado
 def fig_gap(w):
     section("1. Onde o PPO ganha e perde da heurística (vs heurístico, mesmos 1000 times)")
     w = w.assign(cat=w.time.map(category))
@@ -200,7 +200,7 @@ def fig_gap(w):
     return t
 
 
-# ---------------------------------------------------------------- 2. Flash Fire
+# 2. Flash Fire
 def fig_flash_fire(b, d, dmg):
     section("2. Flash Fire: Flamethrower sem efeito")
     print("Espécies com Flash Fire no pool:", sorted(FLASH_FIRE & set(d.especie_oponente)))
@@ -253,7 +253,7 @@ def fig_flash_fire(b, d, dmg):
          "57 de 1000 times. Contra o oponente heurístico.")
 
 
-# ---------------------------------------------------------------- 3. dano real
+# 3. dano real
 def damage_group(species):
     ts = types(species)
     if species in FLASH_FIRE:
@@ -307,7 +307,7 @@ def fig_dano_real(d, dmg):
          "Escolha: decisões contra o oponente heurístico.")
 
 
-# ---------------------------------------------------------------- 4. leitura da defesa
+# 4. leitura da defesa
 def fig_defesa(d, dmg):
     section("4. Confrontos neutros do Swampert: Earthquake ou Surf pela defesa do oponente")
 
@@ -355,7 +355,7 @@ def fig_defesa(d, dmg):
          "Oponentes em que Earthquake e Surf são neutros. Decisões contra o oponente heurístico.")
 
 
-# ---------------------------------------------------------------- 5. teto estrutural
+# 5. teto estrutural
 def fig_teto(w):
     section("5. Teto estrutural")
     hard = w.todas < 0.25
@@ -386,7 +386,7 @@ def fig_teto(w):
          "\"Forte\": lendários e atacantes de stats altos (lista no script). Contra o oponente heurístico.")
 
 
-# ---------------------------------------------------------------- tabelas sem figura
+# tabelas sem figura
 def extras(d, w):
     section("6. Golpes sem efeito (vs heurístico, decisões de ataque)")
     a = d[(d.op == "heuristic") & (d.force_switch == 0) & d.acao.isin(MOVE_TYPE)]

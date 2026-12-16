@@ -1,4 +1,4 @@
-"""Escreve as tabelas do relatório de dados da fase 2 do 3v3."""
+"""Escreve as tabelas de dados do relatório 3v3."""
 
 import argparse
 import json

@@ -28,7 +28,7 @@ CONFIG_PREFIX = {
     "B": "3v3-ppo-sparse-id-300k",
     "C": "3v3-ppo-shaped-noid-300k",
 }
-# Extra treinado contra o heurístico: fica fora das figuras 01–09 e do relatório principal.
+# D treinou contra o heurístico; fica fora das figuras 01–09.
 EXTRA_PREFIX = {"D": "3v3-ppo-shaped-noid-vsheur-300k"}
 BASELINES = ("baseline-random", "baseline-maxbp", "baseline-heuristic")
 TYPE_CHART = GenData.from_gen(3).type_chart
