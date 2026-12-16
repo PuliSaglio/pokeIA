@@ -1,0 +1,37 @@
+{
+  "name": "ppo-shaped-300k-s3",
+  "algo": "ppo",
+  "reward": "shaped",
+  "seed": 3,
+  "timesteps": 300000,
+  "battle_format": "gen3customgame",
+  "include_type_multipliers": false,
+  "levitate_share": 0,
+  "memory_signal": "hp_delta",
+  "actions": [
+    "earthquake",
+    "surf",
+    "icebeam",
+    "toxic"
+  ],
+  "checkpoint_every": 10000,
+  "hyperparameters": {
+    "learning_rate": 0.0003,
+    "n_steps": 500,
+    "batch_size": 100,
+    "n_epochs": 5,
+    "gamma": 0.98,
+    "gae_lambda": 0.95,
+    "ent_coef": 0.015,
+    "policy_kwargs": {
+      "net_arch": [
+        64,
+        64
+      ]
+    },
+    "device": "cpu"
+  },
+  "timesteps_completed": 300000,
+  "episodes_completed": 90331,
+  "elapsed_seconds": 1101.2071597469912
+}

@@ -1,4 +1,4 @@
-"""Figuras do Marco 7 (fase 3, PPO): curvas sparse×shaped, memória por hipótese, superstição do H2."""
+"""Figuras 6–8 (PPO): curvas sparse×shaped, memória por hipótese, superstição do H2."""
 import glob
 import matplotlib.pyplot as plt
 import numpy as np

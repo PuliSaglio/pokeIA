@@ -1,4 +1,4 @@
-"""Passo 2: valida que a Gen 3 roda via poke-env num servidor Showdown local."""
+"""Valida que a Gen 3 roda via poke-env num servidor Showdown local."""
 import asyncio
 import sys
 

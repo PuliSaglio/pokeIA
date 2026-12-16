@@ -1,0 +1,77 @@
+{
+  "name": "3v3-ppo-sparse-id-300k-s1",
+  "format": "3v3",
+  "algo": "ppo",
+  "reward": "sparse",
+  "seed": 1,
+  "timesteps": 300000,
+  "battle_format": "gen3customgame",
+  "opponent_identity": true,
+  "team": "Swampert @ Leftovers\nAbility: Torrent\nLevel: 100\nEVs: 252 HP / 4 Atk / 252 SpD\nRelaxed Nature\n- Earthquake\n- Surf\n- Ice Beam\n- Toxic\n\nCharizard @ Leftovers\nAbility: Blaze\nLevel: 100\nEVs: 4 Atk / 252 SpA / 252 Spe\nTimid Nature\n- Flamethrower\n- Dragon Claw\n- Earthquake\n- Aerial Ace\n\nVenusaur @ Leftovers\nAbility: Overgrow\nLevel: 100\nEVs: 252 HP / 252 SpA / 4 SpD\nModest Nature\n- Giga Drain\n- Sludge Bomb\n- Sleep Powder\n- Synthesis\n",
+  "actions": [
+    {
+      "acao": 0,
+      "golpes": {
+        "swampert": "earthquake",
+        "charizard": "flamethrower",
+        "venusaur": "gigadrain"
+      }
+    },
+    {
+      "acao": 1,
+      "golpes": {
+        "swampert": "surf",
+        "charizard": "dragonclaw",
+        "venusaur": "sludgebomb"
+      }
+    },
+    {
+      "acao": 2,
+      "golpes": {
+        "swampert": "icebeam",
+        "charizard": "earthquake",
+        "venusaur": "sleeppowder"
+      }
+    },
+    {
+      "acao": 3,
+      "golpes": {
+        "swampert": "toxic",
+        "charizard": "aerialace",
+        "venusaur": "synthesis"
+      }
+    },
+    {
+      "acao": 4,
+      "troca": "swampert"
+    },
+    {
+      "acao": 5,
+      "troca": "charizard"
+    },
+    {
+      "acao": 6,
+      "troca": "venusaur"
+    }
+  ],
+  "checkpoint_every": 10000,
+  "hyperparameters": {
+    "learning_rate": 0.0003,
+    "n_steps": 2048,
+    "batch_size": 256,
+    "n_epochs": 5,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "ent_coef": 0.01,
+    "policy_kwargs": {
+      "net_arch": [
+        128,
+        128
+      ]
+    },
+    "device": "cpu"
+  },
+  "timesteps_completed": 301056,
+  "episodes_completed": 20697,
+  "elapsed_seconds": 920.576137637996
+}

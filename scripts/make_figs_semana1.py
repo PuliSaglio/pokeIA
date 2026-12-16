@@ -1,4 +1,4 @@
-"""Figuras do diário (marcos 1-3): baselines, vitória por tipo, imunes a Earthquake."""
+"""Figuras 1–3 do diário: baselines, vitória por tipo, imunes a Earthquake."""
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd

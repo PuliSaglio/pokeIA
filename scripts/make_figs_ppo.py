@@ -1,4 +1,4 @@
-"""Figuras do Marco 6: curva de aprendizado do PPO e comparação por grupo de imunidade."""
+"""Figuras 4–5: curva de aprendizado do PPO e comparação por grupo de imunidade."""
 import re
 import matplotlib.pyplot as plt
 import numpy as np

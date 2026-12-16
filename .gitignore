@@ -1,5 +1,10 @@
 .venv/
 __pycache__/
 *.pyc
-runs/
+/runs/
+results/runs/**
+!results/runs/*/
+!results/runs/*/config.json
+!results/runs/*/episodes.csv
 results/models/
+results/**/*.lock
